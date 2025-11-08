@@ -1,0 +1,26 @@
+{
+  "staging": {
+    "awscloudformation": {
+      "AuthRoleName": "amplify-websocketsrooms-staging-db1db-authRole",
+      "UnauthRoleArn": "arn:aws:iam::838074920149:role/amplify-websocketsrooms-staging-db1db-unauthRole",
+      "AuthRoleArn": "arn:aws:iam::838074920149:role/amplify-websocketsrooms-staging-db1db-authRole",
+      "Region": "us-east-1",
+      "DeploymentBucketName": "amplify-websocketsrooms-staging-db1db-deployment",
+      "UnauthRoleName": "amplify-websocketsrooms-staging-db1db-unauthRole",
+      "StackName": "amplify-websocketsrooms-staging-db1db",
+      "StackId": "arn:aws:cloudformation:us-east-1:838074920149:stack/amplify-websocketsrooms-staging-db1db/53d50940-ac35-11f0-b4b9-12ed42d0b119",
+      "AmplifyAppId": "d3w4n1xn17w3e4"
+    },
+    "categories": {
+      "function": {
+        "WebSocketsRoomsMAnager": {
+          "deploymentBucketName": "amplify-websocketsrooms-staging-db1db-deployment",
+          "s3Key": "amplify-builds/WebSocketsRoomsMAnager-364d5a524764655a6e4a-build.zip"
+        }
+      },
+      "api": {
+        "WebSocketsRooms": {}
+      }
+    }
+  }
+}

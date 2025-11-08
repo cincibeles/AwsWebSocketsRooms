@@ -1,0 +1,21 @@
+type Room @model @auth(rules: [{allow: public}]) {
+  id: ID!
+  size: Int!
+  Connections: [Connection] @hasMany(indexName: "byRoom", fields: ["id"])
+}
+
+type Connection @model @auth(rules: [{allow: public}]) {
+  id: ID!
+  joinAt: Int!
+  roomID: ID @index(name: "byRoom")
+  room: Room @belongsTo(fields: ["roomID"])
+  queue: ID
+}
+
+type Queue @model @auth(rules: [{allow: public}]) {
+  id: ID! @primaryKey
+  prefix: String!
+  roomSize: Int!
+  connection: ID!
+}
+
